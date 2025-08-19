@@ -106,16 +106,16 @@ class AsgConstruct(Construct):
                 launch_template_overrides=[
                     autoscaling.LaunchTemplateOverrides(
                         instance_type=ec2.InstanceType("g4dn.xlarge")),
-                    autoscaling.LaunchTemplateOverrides(
-                        instance_type=ec2.InstanceType("g5.xlarge")),
-                    autoscaling.LaunchTemplateOverrides(
-                        instance_type=ec2.InstanceType("g6.xlarge")),
-                    autoscaling.LaunchTemplateOverrides(
-                        instance_type=ec2.InstanceType("g4dn.2xlarge")),
-                    autoscaling.LaunchTemplateOverrides(
-                        instance_type=ec2.InstanceType("g5.2xlarge")),
-                    autoscaling.LaunchTemplateOverrides(
-                        instance_type=ec2.InstanceType("g6.2xlarge")),
+                    # autoscaling.LaunchTemplateOverrides(
+                    #     instance_type=ec2.InstanceType("g5.xlarge")),
+                    # autoscaling.LaunchTemplateOverrides(
+                    #     instance_type=ec2.InstanceType("g6.xlarge")),
+                    # autoscaling.LaunchTemplateOverrides(
+                    #     instance_type=ec2.InstanceType("g4dn.2xlarge")),
+                    # autoscaling.LaunchTemplateOverrides(
+                    #     instance_type=ec2.InstanceType("g5.2xlarge")),
+                    # autoscaling.LaunchTemplateOverrides(
+                    #     instance_type=ec2.InstanceType("g6.2xlarge")),
                 ],
             ),
             min_capacity=0,
