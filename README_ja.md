@@ -108,7 +108,7 @@ arn:aws:cloudformation:[us-east-1]:[your-account-id]:stack/ComfyUIStack/[uuid]
 aws ssm start-session --target "$(aws ec2 describe-instances --filters "Name=tag:Name,Values=ComfyUIStack/Host" "Name=instance-state-name,Values=running" --query 'Reservations[].Instances[].[InstanceId]' --output text)" --region $AWS_DEFAULT_REGION
 
 # 2. コンテナに SSH 接続
-container_id=$(sudo docker container ls --format '{{.ID}} {{.Image}}' | grep 'comfyui:latest$' | awk '{print $1}')
+container_id=$(sudo docker container ls --format '{{.ID}} {{.Image}}' | grep 'dkr.ecr.ap-northeast-1.amazonaws.com' | awk '{print $1}')
 sudo docker exec -it $container_id /bin/bash
 
 # 3. 必要なモデル、lora、controlnet などをインストール (すべてをスクリプトに含めて実行することもできます)
